@@ -16,7 +16,7 @@ dev = [
     "types-PyYAML>=6.0,<7",
     "testcontainers[neo4j]>=4.15,<5",
     # FastAPI's TestClient (api/tests); httpx2 is not an encode project, so not used (M1.7d).
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
 ]
 
 [tool.uv]

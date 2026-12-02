@@ -7,7 +7,7 @@ license = "Apache-2.0"
 dependencies = [
     "faker>=40.43,<41",
     "followthemoney>=4.11,<5",
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "neonradar-contracts",
     "neonradar-keys",
     "numpy==2.5.*",
